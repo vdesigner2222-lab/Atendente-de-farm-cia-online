@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmaPrime | Atendimento Rápido e Humanizado</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <i class="fas fa-plus-square"></i> Pharma<span>Prime</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#como-funciona">Como Funciona</a></li>
+                <li><a href="#solicitar" class="btn-nav">Solicitar Agora</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Sua saúde não pode esperar.</h1>
+            <p>Peça seus medicamentos em segundos e receba atendimento humano via WhatsApp.</p>
+            <a href="#solicitar" class="btn-main">Pedir Medicamento</a>
+        </div>
+    </section>
+
+    <section id="como-funciona" class="features container">
+        <div class="feature-card">
+            <i class="fas fa-file-medical"></i>
+            <h3>Envie seu Pedido</h3>
+            <p>Diga o que precisa ou envie a foto da sua receita médica.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-user-md"></i>
+            <h3>Análise Técnica</h3>
+            <p>Um farmacêutico validará seu pedido em poucos minutos.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fas fa-truck"></i>
+            <h3>Entrega Ágil</h3>
+            <p>Confirmamos o valor e entregamos no conforto da sua casa.</p>
+        </div>
+    </section>
+
+    <section id="solicitar" class="order-section">
+        <div class="container">
+            <div class="form-container">
+                <h2>Solicitar Medicamento</h2>
+                <p class="subtitle">Preencha os dados abaixo para retorno imediato.</p>
+                
+                <form id="med-form">
+                    <div class="form-group">
+                        <label for="medicamento">Nome do Medicamento/Produto</label>
+                        <input type="text" id="medicamento" placeholder="Ex: Dipirona 500mg" required>
+                    </div>
+
+                    <div class="form-group radio-group">
+                        <label>Possui receita médica?</label>
+                        <div class="options">
+                            <label><input type="radio" name="receita" value="nao" checked> Não</label>
+                            <label><input type="radio" name="receita" value="sim"> Sim</label>
+                        </div>
+                    </div>
+
+                    <div id="upload-section" class="form-group hidden">
+                        <label for="arquivo">Anexar Receita (Foto ou PDF)</label>
+                        <input type="file" id="arquivo" accept="image/*,.pdf">
+                    </div>
+
+                    <hr>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nome">Seu Nome</label>
+                            <input type="text" id="nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="whatsapp">WhatsApp</label>
+                            <input type="tel" id="whatsapp" placeholder="(00) 00000-0000" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="endereco">Endereço de Entrega</label>
+                        <input type="text" id="endereco" placeholder="Rua, número e bairro" required>
+                    </div>
+
+                    <div class="delivery-info">
+                        <i class="fas fa-info-circle"></i> 
+                        <span>Frete fixo para sua região: <strong>R$ 10,00</strong>*</span>
+                        <small>(Sujeito a alteração conforme bairro)</small>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Enviar Solicitação</button>
+                    
+                    <p class="disclaimer">
+                        *Medicamentos sujeitos à prescrição médica só são vendidos mediante apresentação de receita válida.
+                    </p>
+                </form>
+
+                <div id="success-msg" class="hidden">
+                    <div class="success-content">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Recebemos sua solicitação!</h3>
+                        <p>Um atendente irá responder em instantes no seu WhatsApp.</p>
+                        <a href="#" id="whatsapp-direct" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Agilizar no WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 PharmaPrime - Atendimento Ético e Seguro.</p>
+            <p><small>Respeitamos a LGPD: Seus dados são usados apenas para este atendimento.</small></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
